@@ -1,3 +1,3 @@
-Welcome to the RevelDevs wiki!
+Welcome to the RevelDevs Chess application wiki!
 
 [Wireframes](files/chesswireframe.pdf "Chess Wireframe PDF")
